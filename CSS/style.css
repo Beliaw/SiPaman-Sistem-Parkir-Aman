@@ -1,0 +1,198 @@
+:root {
+  --bg-canvas: #F6F7F9;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #F4F4F5;
+  --border-hairline: #E4E4E7;
+  --text-ink: #18181B;
+  --text-muted: #52525B;
+  --telkom-crimson: #B6252A;
+  --telkom-hover: #931B20;
+  --telkom-tint: #FEF2F2;
+  --grid-dot: #D4D4D8;
+}
+
+html.dark {
+  --bg-canvas: #0B0B0E;
+  --bg-surface: #141418;
+  --bg-soft: #1E1E24;
+  --border-hairline: #27272E;
+  --text-ink: #F4F4F5;
+  --text-muted: #A1A1AA;
+  --telkom-crimson: #D9383E;
+  --telkom-hover: #B6252A;
+  --telkom-tint: rgba(217, 56, 62, 0.14);
+  --grid-dot: #27272E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-ink);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 16px;
+}
+
+.surface-soft {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-hairline);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Subtle Telkom dot pattern for hero panels */
+.dot-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.dot-pattern-light {
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Telkom accent top stripe */
+.telkom-accent-bar {
+  height: 3px;
+  background: linear-gradient(90deg, #B6252A 0%, #D9383E 60%, #18181B 100%);
+}
+
+/* Interactive button feedback */
+.btn-press {
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+.btn-press:active {
+  transform: scale(0.98);
+}
+
+/* Tap target accessibility (min 44px on mobile controls) */
+.tap-target {
+  min-height: 44px;
+}
+
+/* Animasi Palang Gerbang */
+.barrier-arm {
+  transform-origin: 50px 94px;
+  transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.barrier-open { transform: rotate(-72deg); }
+.barrier-closed { transform: rotate(0deg); }
+.barrier-hold { transform: rotate(-6deg); }
+
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.anim-pulse { animation: pulseSoft 1.5s ease-in-out infinite; }
+
+@keyframes toastIn {
+  from { transform: translateY(14px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.toast-anim { animation: toastIn 0.2s ease-out forwards; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 0.22s ease-out forwards; }
+
+/* QR Countdown Ring */
+.qr-ring-progress {
+  transition: stroke-dashoffset 0.8s linear, stroke 0.25s ease;
+}
+
+/* Smartphone Preview Shell (opsional toggle di desktop) */
+.phone-shell {
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 36px;
+  border: 10px solid #18181B;
+  box-shadow: 0 24px 48px -12px rgba(24, 24, 27, 0.28);
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+html.dark .phone-shell {
+  border-color: #27272E;
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.65);
+}
+
+/* Custom thin scrollbar for dark/light panels */
+.thin-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.thin-scroll::-webkit-scrollbar-track { background: transparent; }
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 999px;
+}
+html.dark .thin-scroll::-webkit-scrollbar-thumb { background: #3F3F46; }
+
+/* Sidebar transition */
+.sidebar-collapsed .sidebar-label { display: none; }
+.sidebar-collapsed { width: 76px !important; }
+.sidebar-collapsed .sidebar-item { justify-content: center; padding-left: 0; padding-right: 0; }
+
+/* Print / Save QR Ticket clean styles */
+@media print {
+  .no-print { display: none !important; }
+  body { background: #FFFFFF !important; color: #000000 !important; }
+}
+
+/* =====================================================================
+   MODE WIREFRAME (LO-FI) UNTUK DOKUMENTASI DPPL
+   ===================================================================== */
+body.wireframe-mode {
+  filter: grayscale(100%) contrast(1.08);
+  background: #FFFFFF !important;
+  color: #111827 !important;
+  background-image: radial-gradient(#CBD5E1 1px, transparent 1px) !important;
+  background-size: 16px 16px !important;
+}
+body.wireframe-mode * {
+  box-shadow: none !important;
+  background-image: none !important;
+}
+body.wireframe-mode .surface-card,
+body.wireframe-mode .surface-soft,
+body.wireframe-mode header,
+body.wireframe-mode aside,
+body.wireframe-mode main section > div {
+  background-color: #FFFFFF !important;
+  border-color: #334155 !important;
+  color: #111827 !important;
+}
+body.wireframe-mode button {
+  border: 1.5px dashed #334155 !important;
+}
+body.wireframe-mode .wf-badge {
+  border: 1px solid #334155 !important;
+}
+body.wireframe-mode #wf-banner {
+  display: flex !important;
+}
+body.wireframe-mode [class*="text-white"] {
+  color: #111827 !important;
+}
+body.wireframe-mode .bg-telkom,
+body.wireframe-mode .bg-ink {
+  background-color: #E5E7EB !important;
+  color: #111827 !important;
+}
