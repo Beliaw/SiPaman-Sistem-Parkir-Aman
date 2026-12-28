@@ -121,9 +121,9 @@
                 <p class="text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-3">Akun Demo Pengujian per Peran (1-Klik Masuk)</p>
                 <div class="space-y-2">
                   ${[
-                    { email: 'petugas@telkomuniversity.ac.id', pass: 'petugas123', role: 'Petugas Parkir', name: 'Slamet Riyadi (PTG-001)', desc: 'ANPR, Buka/Tahan Palang, Manual & Anomali', badge: 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-900' },
-                    { email: 'admin@telkomuniversity.ac.id', pass: 'admin123', role: 'Admin Pengelola', name: 'Hendra Wijaya (ADM-001)', desc: 'CRUD Area, Pengguna, Laporan CSV & Prediksi', badge: 'bg-telkom-tint text-telkom border-telkom/25 dark:bg-telkom/20 dark:text-rose-300' },
-                    { email: 'pimpinan@telkomuniversity.ac.id', pass: 'pimpinan123', role: 'Pimpinan', name: 'Prof. Dewi Anggraini', desc: 'Rekapitulasi Eksekutif (Read-Only)', badge: 'bg-zinc-100 text-zinc-700 border-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:border-zinc-700' }
+                    { email: 'petugas@telkomuniversity.ac.id', pass: 'petugas123', role: 'Petugas Parkir', name: 'Andi Oli Samping (PTG-001)', desc: 'ANPR, Buka/Tahan Palang, Manual & Anomali', badge: 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-900' },
+                    { email: 'admin@telkomuniversity.ac.id', pass: 'admin123', role: 'Admin Pengelola', name: 'Rhei karburator (ADM-001)', desc: 'CRUD Area, Pengguna, Laporan CSV & Prediksi', badge: 'bg-telkom-tint text-telkom border-telkom/25 dark:bg-telkom/20 dark:text-rose-300' },
+                    { email: 'pimpinan@telkomuniversity.ac.id', pass: 'pimpinan123', role: 'Pimpinan', name: 'Prof. Syahrul ganteng', desc: 'Rekapitulasi Eksekutif (Read-Only)', badge: 'bg-zinc-100 text-zinc-700 border-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:border-zinc-700' }
                   ].map(a => `
                     <button type="button" data-demo-email="${a.email}" data-demo-pass="${a.pass}"
                       class="btn-press w-full p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-surface-elevated hover:border-telkom text-left flex flex-wrap items-center justify-between gap-2 transition">
