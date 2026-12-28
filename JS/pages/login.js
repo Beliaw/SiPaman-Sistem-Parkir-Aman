@@ -144,9 +144,9 @@
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
                       ${[
-                        ['108072500101', 'Budi Santoso', 'Mahasiswa • L 4521 AB'],
-                        ['198504120023', 'Dr. Rina Kusuma', 'Dosen • L 1042 M'],
-                        ['199208150041', 'Dina Marlina', 'Tendik • L 1284 CD']
+                        ['108072500101', 'Rohman roamer', 'Mahasiswa • L 4521 AB'],
+                        ['198504120023', 'Dr. Axel midlane', 'Dosen • L 1042 M'],
+                        ['199208150041', 'Fitrah jungle', 'Tendik • L 1284 CD']
                       ].map(([id, nama, sub]) => `
                         <button type="button" data-quick-id="${id}" class="btn-press p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-surface-elevated hover:border-telkom text-left transition">
                           <p class="text-xs font-bold truncate">${nama}</p>
