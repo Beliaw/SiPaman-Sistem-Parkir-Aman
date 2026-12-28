@@ -116,8 +116,8 @@
       users: [
         {
           idPengguna: 'USR-CIV-01',
-          nama: 'Budi Santoso',
-          email: 'budi.santoso@student.telkomuniversity.ac.id',
+          nama: 'Rohman Ayam',
+          email: 'Rohmanayam@student.telkomuniversity.ac.id',
           nimNip: '108072500101',
           kategori: 'Mahasiswa',
           peran: 'civitas',
@@ -126,8 +126,8 @@
         },
         {
           idPengguna: 'USR-CIV-02',
-          nama: 'Dr. Rina Kusuma',
-          email: 'rina.kusuma@telkomuniversity.ac.id',
+          nama: 'Dr. Primadoom',
+          email: 'Prima@telkomuniversity.ac.id',
           nimNip: '198504120023',
           kategori: 'Dosen',
           peran: 'civitas',
@@ -136,8 +136,8 @@
         },
         {
           idPengguna: 'USR-CIV-03',
-          nama: 'Ahmad Fauzi',
-          email: 'ahmad.fauzi@student.telkomuniversity.ac.id',
+          nama: 'Agung anak ayam',
+          email: 'anakayam@student.telkomuniversity.ac.id',
           nimNip: '108072500118',
           kategori: 'Mahasiswa',
           peran: 'civitas',
@@ -146,8 +146,8 @@
         },
         {
           idPengguna: 'USR-CIV-04',
-          nama: 'Dina Marlina',
-          email: 'dina.marlina@telkomuniversity.ac.id',
+          nama: 'adhamlol',
+          email: 'adham@telkomuniversity.ac.id',
           nimNip: '199208150041',
           kategori: 'Tendik',
           peran: 'civitas',
@@ -156,8 +156,8 @@
         },
         {
           idPengguna: 'USR-CIV-05',
-          nama: 'Nadia Putri',
-          email: 'nadia.putri@student.telkomuniversity.ac.id',
+          nama: 'ghina',
+          email: 'ghina@student.telkomuniversity.ac.id',
           nimNip: '108072500205',
           kategori: 'Mahasiswa',
           peran: 'civitas',
@@ -166,7 +166,7 @@
         },
         {
           idPengguna: 'USR-PTG-01',
-          nama: 'Slamet Riyadi',
+          nama: 'Andi Tamvan nan Berani',
           email: 'petugas@telkomuniversity.ac.id',
           idPetugas: 'PTG-001',
           shift: 'Pagi – Sore (06.00–14.00 WIB)',
@@ -176,7 +176,7 @@
         },
         {
           idPengguna: 'USR-ADM-01',
-          nama: 'Hendra Wijaya',
+          nama: 'Rhei oli samping',
           email: 'admin@telkomuniversity.ac.id',
           idAdmin: 'ADM-001',
           wilayahKelola: 'Seluruh Area Parkir Kampus',
@@ -186,7 +186,7 @@
         },
         {
           idPengguna: 'USR-PMP-01',
-          nama: 'Prof. Dewi Anggraini',
+          nama: 'Prof. Syahrul ganteng',
           email: 'pimpinan@telkomuniversity.ac.id',
           idPimpinan: 'PMP-001',
           jabatan: 'Wakil Direktur Bidang Sarana & Prasarana',
